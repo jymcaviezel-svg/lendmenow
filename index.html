@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LENDME NOW</title>
+    <meta
+      name="description"
+      content="Modern personal loan website inspired by lending platforms, with loan calculator, benefits, and quick application flow."
+    />
+    <link rel="icon" href="/favicon.svg" />
+  </head>
+  <body class="bg-slate-950 text-slate-100">
+    <div id="root"></div>
+    <!-- Hidden form for Netlify detection -->
+    <form name="contact" method="POST" data-netlify="true" style="display:none">
+      <input type="hidden" name="form-name" value="contact" />
+      <input name="name" />
+      <input name="email" />
+      <input name="phone" />
+      <textarea name="message"></textarea>
+    </form>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
