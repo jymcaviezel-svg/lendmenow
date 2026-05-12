@@ -42,8 +42,8 @@ exports.handler = async (event) => {
     };
   }
 
-  const transporter = nodemailer.createTransporter({
-    host: 'email-smtp.us-east-1.amazonaws.com', // SES SMTP endpoint
+  const transporter = nodemailer.createTransport({
+    host: 'email-smtp.us-east-1.amazonaws.com',
     port: 587,
     secure: false,
     auth: {

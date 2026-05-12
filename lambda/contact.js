@@ -37,13 +37,13 @@ exports.handler = async (event) => {
     };
   }
 
-  const transporter = nodemailer.createTransporter({
-    host: 'email-smtp.us-east-1.amazonaws.com', // SES SMTP endpoint
+  const transporter = nodemailer.createTransport({
+    host: 'email-smtp.us-east-1.amazonaws.com',
     port: 587,
     secure: false,
     auth: {
-      user: process.env.AKIAQ2ICPPFBRA4ZIFM3,
-      pass: process.env.BFmGJWCRwmpGLuygnpglvO4NpNwTg2s4r3Gpbek7N4JG,
+      user: process.env.SMTP_USER,
+      pass: process.env.SMTP_PASS,
     },
   });
 

@@ -1,5 +1,7 @@
 node_modules
+lambda/node_modules
 dist
+.cdk.out
 .vscode
 .DS_Store
 npm-debug.log*
