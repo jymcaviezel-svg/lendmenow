@@ -7,7 +7,11 @@
     "dev": "vite",
     "server": "node server.js",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "cdk:deploy": "cdk deploy",
+    "cdk:destroy": "cdk destroy",
+    "aws:deploy": "bash deploy-aws.sh",
+    "aws:upload": "bash upload-to-s3.sh"
   },
   "dependencies": {
     "cors": "^2.8.6",

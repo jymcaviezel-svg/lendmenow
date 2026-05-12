@@ -150,7 +150,7 @@ function App() {
     typeof window !== 'undefined' &&
     (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
       ? '/api'
-      : '/.netlify/functions';
+      : 'https://your-api-gateway-url.amazonaws.com/prod'; // Replace with your API Gateway URL
 
   const buildApiPath = (path: string) => `${apiBase}/${path}`;
 
